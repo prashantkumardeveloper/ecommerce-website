@@ -3,6 +3,8 @@
  * Shared formatting, URL, validation, and cart calculation helpers.
  */
 
+require_once __DIR__ . '/../config/site.php';
+
 function e(?string $value): string
 {
     return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');

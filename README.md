@@ -79,7 +79,8 @@ ecommerce-website/
 │   └── images/products/    # 54 local SVG product visuals
 ├── config/
 │   ├── env.php             # Lightweight .env loader
-│   └── database.php        # PDO connection using environment variables
+│   ├── database.php        # PDO connection using environment variables
+│   └── site.php            # Centralized developer branding & support contact config
 ├── database/
 │   ├── ecommerce.sql       # Complete 10-table schema + 54 products + sample orders
 │   └── queries_test.sql    # SQL verification & reconciliation queries
@@ -164,3 +165,14 @@ Add screenshots from your local XAMPP browser session into `docs/screenshots/` u
 | Admin Dashboard | `docs/screenshots/admin-dashboard.png` |
 | Seller Portal | `docs/screenshots/seller-panel.png` |
 | Staff Fulfillment Queue | `docs/screenshots/staff-panel.png` |
+
+---
+
+## Developer & Support
+
+- **Developer:** [Prashant Kumar](https://github.com/prashantkumardeveloper)
+- **Support Email:** [developer.prashant.kumar@gmail.com](mailto:developer.prashant.kumar@gmail.com)
+- **Support Mobile:** [+91 8102985206](tel:+918102985206)
+- **WhatsApp:** [https://wa.me/918102985206](https://wa.me/918102985206)
+
+All public developer and support contact settings are centralized in [`config/site.php`](config/site.php).

@@ -146,6 +146,72 @@ $totalCatalog = (int) $pdo->query("SELECT COUNT(*) FROM products WHERE status = 
             </div>
         </div>
     </section>
+
+    <section class="section support-section" id="contact-support">
+        <div class="container">
+            <div class="support-shell">
+                <div class="support-intro">
+                    <span class="hero-eyebrow">Direct Developer Support</span>
+                    <h2>Contact &amp; Support</h2>
+                    <p>
+                        Have questions, feedback, or technical assistance? Contact the developer directly. I'm here to help!
+                    </p>
+                    <div class="support-cta-row">
+                        <a href="mailto:<?= e(site_config('support_email')) ?>" class="btn-primary">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 2 8 5 8-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Send Email
+                        </a>
+                        <a href="tel:<?= e(site_config('support_phone_tel')) ?>" class="btn-support-ghost">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Call Now
+                        </a>
+                        <a href="<?= e(site_config('whatsapp_url')) ?>" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="support-cards">
+                    <div class="support-card">
+                        <div class="support-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <span class="support-label">Developer</span>
+                            <a href="<?= e(site_config('github_profile')) ?>" target="_blank" rel="noopener noreferrer" class="support-value">
+                                <?= e(site_config('developer_name')) ?>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="support-card">
+                        <div class="support-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 2 8 5 8-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <span class="support-label">Support Email</span>
+                            <a href="mailto:<?= e(site_config('support_email')) ?>" class="support-value">
+                                <?= e(site_config('support_email')) ?>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="support-card">
+                        <div class="support-icon">
+                            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div>
+                            <span class="support-label">Support Mobile</span>
+                            <a href="tel:<?= e(site_config('support_phone_tel')) ?>" class="support-value">
+                                <?= e(site_config('support_phone')) ?>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 </main>
 
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -3,10 +3,10 @@
         <div>
             <div class="brand footer-brand">
                 <span class="brand-mark">S</span>
-                <span>ShopSphere</span>
+                <span><?= e(site_config('project_name')) ?></span>
             </div>
             <p class="footer-desc">
-                Full-stack multi-role e-commerce marketplace featuring Customer storefront, Seller hub, Staff fulfillment, and Admin governance powered by PHP &amp; MySQL.
+                <?= e(site_config('project_tagline')) ?> featuring Customer storefront, Seller hub, Staff fulfillment, and Admin governance powered by PHP &amp; MySQL.
             </p>
         </div>
         <div>
@@ -28,19 +28,22 @@
             </ul>
         </div>
         <div>
-            <h4>Account &amp; Setup</h4>
+            <h4>Support &amp; Contact</h4>
             <ul>
-                <li><a href="<?= e(base_url('register.php')) ?>">Create Account</a></li>
-                <li><a href="<?= e(base_url('cart.php')) ?>">Shopping Cart</a></li>
-                <li><a href="<?= e(base_url('user/orders.php')) ?>">Order History</a></li>
-                <li><a href="<?= e(base_url('setup.php')) ?>">Local Demo Setup</a></li>
+                <li><a href="<?= e(base_url('index.php#contact-support')) ?>">Contact &amp; Support</a></li>
+                <li><a href="mailto:<?= e(site_config('support_email')) ?>"><?= e(site_config('support_email')) ?></a></li>
+                <li><a href="tel:<?= e(site_config('support_phone_tel')) ?>"><?= e(site_config('support_phone')) ?></a></li>
+                <li><a href="<?= e(site_config('whatsapp_url')) ?>" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
         <div class="container footer-bottom-wrap">
-            <span>&copy; <?= date('Y') ?> ShopSphere E-Commerce. Built with HTML5, CSS3, JavaScript, PHP &amp; MySQL.</span>
-            <span>XAMPP Local Marketplace Architecture</span>
+            <span>
+                Designed &amp; Developed by
+                <a href="<?= e(site_config('github_profile')) ?>" target="_blank" rel="noopener noreferrer" class="footer-dev-link"><?= e(site_config('developer_name')) ?></a>
+            </span>
+            <span><?= e(site_config('project_tagline')) ?></span>
         </div>
     </div>
 </footer>

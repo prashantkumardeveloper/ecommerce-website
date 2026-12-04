@@ -22,7 +22,7 @@ $currentPath = $_SERVER['PHP_SELF'] ?? '';
     <div class="container nav-wrap">
         <a href="<?= e(base_url('index.php')) ?>" class="brand">
             <span class="brand-mark">S</span>
-            <span>ShopSphere</span>
+            <span><?= e(site_config('project_name')) ?></span>
         </a>
 
         <form action="<?= e(base_url('products.php')) ?>" method="GET" class="nav-search">
@@ -35,6 +35,7 @@ $currentPath = $_SERVER['PHP_SELF'] ?? '';
         <nav class="nav-links" id="navLinks">
             <a href="<?= e(base_url('index.php')) ?>" class="<?= str_ends_with($currentPath, '/index.php') ? 'active' : '' ?>">Home</a>
             <a href="<?= e(base_url('products.php')) ?>" class="<?= str_contains($currentPath, 'products.php') && !str_contains($currentPath, '/admin/') && !str_contains($currentPath, '/seller/') ? 'active' : '' ?>">Catalog</a>
+            <a href="<?= e(base_url('index.php#contact-support')) ?>">Support</a>
 
             <?php if (!$auth || $auth['role'] === 'user'): ?>
                 <a href="<?= e(base_url('cart.php')) ?>" class="cart-link">
