@@ -39,12 +39,26 @@ function get_db(): PDO
 
     $dsn = sprintf('mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4', $host, $port, $name);
 
+    $options = [
+        PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES   => false,
+    ];
+
+    $sslMode = strtolower((string) env_value('DB_SSL', 'false'));
+    if (in_array($sslMode, ['1', 'true', 'yes', 'required'], true)) {
+        $caPath = env_value('DB_SSL_CA', '/etc/ssl/certs/ca-certificates.crt');
+        if ($caPath !== null && $caPath !== '' && is_file($caPath)) {
+            $options[PDO::MYSQL_ATTR_SSL_CA] = $caPath;
+        }
+        $verify = strtolower((string) env_value('DB_SSL_VERIFY', 'true'));
+        if (in_array($verify, ['0', 'false', 'no'], true)) {
+            $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
+        }
+    }
+
     try {
-        $pdo = new PDO($dsn, $user, $pass, [
-            PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
-            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            PDO::ATTR_EMULATE_PREPARES   => false,
-        ]);
+        $pdo = new PDO($dsn, $user, $pass, $options);
     } catch (PDOException $e) {
         error_log('Database connection failed: ' . $e->getMessage());
         http_response_code(500);
