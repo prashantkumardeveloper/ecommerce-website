@@ -1,9 +1,11 @@
 <div align="center">
 
-# ShopSphere — Multi-Role E-Commerce Platform
+# ShopSphere – Multi-Role E-Commerce Website
 
 **A full-stack, role-based e-commerce marketplace engineered with HTML5, CSS3, JavaScript, PHP (PDO), and MySQL.**
 
+[![Live Demo](https://img.shields.io/badge/Vercel-Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shopsphere-one-phi.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prashantkumardeveloper/ecommerce-website)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -12,6 +14,7 @@
 [![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)](https://www.phpmyadmin.net/)
 [![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)](https://www.apachefriends.org/)
 
+[Live Demo](https://shopsphere-one-phi.vercel.app) &bull;
 [Repository](https://github.com/prashantkumardeveloper/ecommerce-website) &bull;
 [Overview](#project-overview) &bull;
 [Four Modules](#four-role-modules) &bull;
@@ -22,6 +25,14 @@
 [Developer & Support](#developer--support)
 
 </div>
+
+---
+
+## Live Demo
+
+Experience ShopSphere live:
+
+**[Open ShopSphere Website](https://shopsphere-one-phi.vercel.app)** (`https://shopsphere-one-phi.vercel.app`)
 
 ---
 
