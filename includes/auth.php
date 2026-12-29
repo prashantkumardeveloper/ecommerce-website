@@ -27,6 +27,7 @@ class StatelessCookieSessionHandler implements SessionHandlerInterface
     public function close(): bool { return true; }
     public function destroy(string $id): bool
     {
+        unset($_COOKIE[$this->cookieName]);
         if (!headers_sent()) {
             setcookie($this->cookieName, '', [
                 'expires'  => time() - 3600,
