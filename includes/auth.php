@@ -64,7 +64,7 @@ class StatelessCookieSessionHandler implements SessionHandlerInterface
     public function write(string $id, string $data): bool
     {
         if (headers_sent()) {
-            return false;
+            return true;
         }
         $iv = random_bytes(16);
         $cipher = openssl_encrypt($data, 'aes-256-cbc', $this->encKey, OPENSSL_RAW_DATA, $iv);
@@ -85,6 +85,9 @@ class StatelessCookieSessionHandler implements SessionHandlerInterface
 }
 
 if (session_status() === PHP_SESSION_NONE) {
+    if (ob_get_level() === 0) {
+        ob_start();
+    }
     $isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
         || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
 
